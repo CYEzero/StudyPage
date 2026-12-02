@@ -1,0 +1,451 @@
+{
+  "format": 1,
+  "generated_at": "2026-12-02T12:38:45.998Z",
+  "subjects": [
+    {
+      "slug": "calculus-2",
+      "name": "微积分 2",
+      "nodes": 17,
+      "assets": 43
+    }
+  ],
+  "react": {
+    "version": "19.3.1",
+    "source": "$STUDYMATE_REACT_DIR",
+    "files": {
+      "scheduler": "vendor/scheduler.production.js",
+      "react": "vendor/react.production.js",
+      "reactDomCore": "vendor/react-dom.production.js",
+      "reactDom": "vendor/react-dom-client.production.js"
+    }
+  },
+  "client": {
+    "file": "lib/client.js",
+    "sha256": "db256fd606bf9e776aa0ebe4246c1192430f92bc070baa8fe00759e2bb1612ef",
+    "bytes": 529787
+  },
+  "third_party": [
+    {
+      "path": "vendor/scheduler.production.js",
+      "module": "scheduler",
+      "upstream": "scheduler/cjs/scheduler.production.js",
+      "version": "19.3.1",
+      "sha256": "679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f"
+    },
+    {
+      "path": "vendor/react.production.js",
+      "module": "react",
+      "upstream": "react/cjs/react.production.js",
+      "version": "19.3.1",
+      "sha256": "0b5529981841afa1b58c76ba85c29bb681ff5f07cd8cde6a10b967d3915b8e1c"
+    },
+    {
+      "path": "vendor/react-dom.production.js",
+      "module": "react-dom",
+      "upstream": "react-dom/cjs/react-dom.production.js",
+      "version": "19.3.1",
+      "sha256": "7a05d7f7bb2b02aae84018a88d4815a2181eef48d2cb8172d403eaa2b131eefd"
+    },
+    {
+      "path": "vendor/react-dom-client.production.js",
+      "module": "react-dom/client",
+      "upstream": "react-dom/cjs/react-dom-client.production.js",
+      "version": "19.3.1",
+      "sha256": "a319b413b7a19ee34422d9a12a8e7afd003c07846716d278ba1a0898e8cb6251"
+    },
+    {
+      "path": "vendor/katex.production.js",
+      "module": "katex",
+      "upstream": "lib/katex/katex.min.js",
+      "version": "0.18.7",
+      "sha256": "10a91b479cd927446ceb60409fb0d72b5d0d05eaf446c9e52fafd64058c84540"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/calculus-2/assets/img/pool/KKT条件-内点边界与角点解-biseki2-26.jpg",
+      "role": "asset",
+      "bytes": 40799
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/KKT条件-拉格朗日函数下界调整-biseki2-27.jpg",
+      "role": "asset",
+      "bytes": 40105
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/一阶线性方程-RC串联电路-biseki2-19.jpg",
+      "role": "asset",
+      "bytes": 11622
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/一阶线性方程-RL串联电路-biseki2-20.jpg",
+      "role": "asset",
+      "bytes": 11105
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/三重积分-机器人手臂转动惯量-biseki2-30.jpg",
+      "role": "asset",
+      "bytes": 35476
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/三重积分-柱坐标点P指定-biseki2-28.jpg",
+      "role": "asset",
+      "bytes": 13578
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/三重积分-球坐标光线上下面-biseki2-31.jpg",
+      "role": "asset",
+      "bytes": 24855
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/三重积分-球坐标点P指定-biseki2-29.jpg",
+      "role": "asset",
+      "bytes": 16373
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/二阶微分方程-RLC串联电路-biseki2-34.jpg",
+      "role": "asset",
+      "bytes": 11688
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/二阶微分方程-阻尼振动三种分类-波形对比-biseki2-33.jpg",
+      "role": "asset",
+      "bytes": 32470
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/偏导数-断面切线斜率fx-biseki2-04.jpg",
+      "role": "asset",
+      "bytes": 12925
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/偏导数-断面切线斜率fy-biseki2-05.jpg",
+      "role": "asset",
+      "bytes": 13183
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/全微分-切平面几何直观-biseki2-06.jpg",
+      "role": "asset",
+      "bytes": 33842
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/多变量函数-二元函数-抛物面图形-biseki2-02.jpg",
+      "role": "asset",
+      "bytes": 36977
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/多变量函数-二元函数-马鞍面图形-biseki2-03.jpg",
+      "role": "asset",
+      "bytes": 38060
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/多变量函数-外积-右手系与面积-biseki2-01.jpg",
+      "role": "asset",
+      "bytes": 23774
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/微分方程-方向场与解曲线-biseki2-18.jpg",
+      "role": "asset",
+      "bytes": 25591
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/总复习-四大知识锁链-依赖关系-biseki2-42.jpg",
+      "role": "asset",
+      "bytes": 114557
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-RC电路阶跃响应-充电曲线-biseki2-40.jpg",
+      "role": "asset",
+      "bytes": 13245
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-RLC电路阶跃响应-过冲减衰-biseki2-41.jpg",
+      "role": "asset",
+      "bytes": 16637
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-卷积定理-可换图式-biseki2-36.jpg",
+      "role": "asset",
+      "bytes": 16922
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-布罗姆维奇积分-右闭路径-biseki2-39.jpg",
+      "role": "asset",
+      "bytes": 21341
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-布罗姆维奇积分-左半圆围道-biseki2-37.jpg",
+      "role": "asset",
+      "bytes": 24953
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-布罗姆维奇积分-左闭路径-biseki2-38.jpg",
+      "role": "asset",
+      "bytes": 19556
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉普拉斯变换-收敛域RoC-右半平面-biseki2-35.jpg",
+      "role": "asset",
+      "bytes": 28077
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉格朗日乘数法-双约束曲面交线-biseki2-24.jpg",
+      "role": "asset",
+      "bytes": 23752
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉格朗日乘数法-梯度线性结合-biseki2-25.jpg",
+      "role": "asset",
+      "bytes": 14310
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/拉格朗日乘数法-等高线与约束曲线相切-biseki2-23.jpg",
+      "role": "asset",
+      "bytes": 37497
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/数值积分-梯形法则近似-biseki2-32.jpg",
+      "role": "asset",
+      "bytes": 16095
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/方向导数-加托微分与弗雷歇微分-逼近路径-biseki2-13.jpg",
+      "role": "asset",
+      "bytes": 33638
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/最速下降法-过大学习率振荡-biseki2-17.jpg",
+      "role": "asset",
+      "bytes": 20858
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/梯度-最速下降法-椭圆等高线轨迹-biseki2-08.jpg",
+      "role": "asset",
+      "bytes": 36003
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/梯度-等高线正交-勾配与切线-biseki2-07.jpg",
+      "role": "asset",
+      "bytes": 28050
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/欧拉法-稳定步长收敛-biseki2-21.jpg",
+      "role": "asset",
+      "bytes": 12796
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/欧拉法-过大步长振荡发散-biseki2-22.jpg",
+      "role": "asset",
+      "bytes": 49058
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/链式法则-极坐标雅可比行列式-扇形微元-biseki2-10.jpg",
+      "role": "asset",
+      "bytes": 32365
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/链式法则-雅可比矩阵-微小矩形映射-biseki2-09.jpg",
+      "role": "asset",
+      "bytes": 30306
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/隐函数定理-二连杆机械臂-奇异姿态-biseki2-12.jpg",
+      "role": "asset",
+      "bytes": 14398
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/隐函数定理-单位圆切线-垂直奇异点-biseki2-11.jpg",
+      "role": "asset",
+      "bytes": 19277
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/黑塞矩阵-极值判定流程图-biseki2-14.jpg",
+      "role": "asset",
+      "bytes": 42346
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/黑塞矩阵-极小与鞍点等高线-biseki2-16.jpg",
+      "role": "asset",
+      "bytes": 36482
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool/黑塞矩阵-驻点四种曲面类型-biseki2-15.jpg",
+      "role": "asset",
+      "bytes": 41413
+    },
+    {
+      "path": "assets/calculus-2/assets/img/pool.md",
+      "role": "asset",
+      "bytes": 14529
+    },
+    {
+      "path": "vendor/scheduler.production.js",
+      "role": "vendor",
+      "bytes": 10264
+    },
+    {
+      "path": "vendor/react.production.js",
+      "role": "vendor",
+      "bytes": 18119
+    },
+    {
+      "path": "vendor/react-dom.production.js",
+      "role": "vendor",
+      "bytes": 7409
+    },
+    {
+      "path": "vendor/react-dom-client.production.js",
+      "role": "vendor",
+      "bytes": 625258
+    },
+    {
+      "path": "studymate-client.js",
+      "role": "client",
+      "bytes": 529787
+    },
+    {
+      "path": "vendor/katex.production.js",
+      "role": "vendor",
+      "bytes": 272794
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_AMS-Regular.woff2",
+      "role": "asset",
+      "bytes": 28076
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "role": "asset",
+      "bytes": 6912
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "role": "asset",
+      "bytes": 6908
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Fraktur-Bold.woff2",
+      "role": "asset",
+      "bytes": 11348
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Fraktur-Regular.woff2",
+      "role": "asset",
+      "bytes": 11316
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Main-Bold.woff2",
+      "role": "asset",
+      "bytes": 25324
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Main-BoldItalic.woff2",
+      "role": "asset",
+      "bytes": 16780
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Main-Italic.woff2",
+      "role": "asset",
+      "bytes": 16988
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Main-Regular.woff2",
+      "role": "asset",
+      "bytes": 26272
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Math-BoldItalic.woff2",
+      "role": "asset",
+      "bytes": 16400
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Math-Italic.woff2",
+      "role": "asset",
+      "bytes": 16440
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_SansSerif-Bold.woff2",
+      "role": "asset",
+      "bytes": 12216
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_SansSerif-Italic.woff2",
+      "role": "asset",
+      "bytes": 12028
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_SansSerif-Regular.woff2",
+      "role": "asset",
+      "bytes": 10344
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Script-Regular.woff2",
+      "role": "asset",
+      "bytes": 9644
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Size1-Regular.woff2",
+      "role": "asset",
+      "bytes": 5468
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Size2-Regular.woff2",
+      "role": "asset",
+      "bytes": 5208
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Size3-Regular.woff2",
+      "role": "asset",
+      "bytes": 3624
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Size4-Regular.woff2",
+      "role": "asset",
+      "bytes": 4928
+    },
+    {
+      "path": "assets/katex/fonts/KaTeX_Typewriter-Regular.woff2",
+      "role": "asset",
+      "bytes": 13568
+    },
+    {
+      "path": "assets/katex/katex.min.css",
+      "role": "asset",
+      "bytes": 22940
+    },
+    {
+      "path": "assets/katex/katex.min.js",
+      "role": "asset",
+      "bytes": 272715
+    },
+    {
+      "path": "assets/katex/LICENSE",
+      "role": "asset",
+      "bytes": 1107
+    },
+    {
+      "path": "assets/katex/fonts/LICENSE",
+      "role": "asset",
+      "bytes": 4616
+    },
+    {
+      "path": "data.js",
+      "role": "data",
+      "bytes": 805574
+    },
+    {
+      "path": "host.js",
+      "role": "page",
+      "bytes": 7604
+    },
+    {
+      "path": "boot.js",
+      "role": "page",
+      "bytes": 2362
+    },
+    {
+      "path": "index.html",
+      "role": "page",
+      "bytes": 1651
+    }
+  ]
+}
