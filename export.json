@@ -1,7 +1,13 @@
 {
   "format": 1,
-  "generated_at": "2026-12-02T12:38:45.998Z",
+  "generated_at": "2026-12-03T00:22:34.945Z",
   "subjects": [
+    {
+      "slug": "ac-circuits",
+      "name": "電気回路（交流回路）",
+      "nodes": 17,
+      "assets": 10
+    },
     {
       "slug": "calculus-2",
       "name": "微积分 2",
@@ -62,6 +68,56 @@
     }
   ],
   "files": [
+    {
+      "path": "assets/ac-circuits/assets/img/pool/力率-力率改善前-电源电流仿真波形-libretexts-01.png",
+      "role": "asset",
+      "bytes": 44626
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/力率-力率改善后-电源电流仿真波形-libretexts-01.png",
+      "role": "asset",
+      "bytes": 46647
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/正弦波交流-直流与交流对比-电压电流波形-openstax-01.webp",
+      "role": "asset",
+      "bytes": 6558
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/电容-纯电容回路-电流超前电压波形-openstax-01.webp",
+      "role": "asset",
+      "bytes": 19942
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/电感-纯电感回路-电流滞后电压波形-openstax-01.webp",
+      "role": "asset",
+      "bytes": 16844
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/电阻-纯电阻回路-电压电流同相波形-openstax-01.webp",
+      "role": "asset",
+      "bytes": 16884
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/直列回路-RLC串联-电路结构图-openstax-01.webp",
+      "role": "asset",
+      "bytes": 20496
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/相量表示-正弦波合成-同频正弦叠加波形-libretexts-01.png",
+      "role": "asset",
+      "bytes": 48850
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool/瞬时电力与平均电力-交流功率-瞬时波形对比-openstax-01.webp",
+      "role": "asset",
+      "bytes": 43650
+    },
+    {
+      "path": "assets/ac-circuits/assets/img/pool.md",
+      "role": "asset",
+      "bytes": 4816
+    },
     {
       "path": "assets/calculus-2/assets/img/pool/KKT条件-内点边界与角点解-biseki2-26.jpg",
       "role": "asset",
@@ -430,7 +486,7 @@
     {
       "path": "data.js",
       "role": "data",
-      "bytes": 805574
+      "bytes": 1312641
     },
     {
       "path": "host.js",
@@ -445,7 +501,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "bytes": 1651
+      "bytes": 1686
     }
   ]
 }
