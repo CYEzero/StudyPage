@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated_at": "2026-12-03T00:22:34.945Z",
+  "generated_at": "2026-12-03T03:32:07.810Z",
   "subjects": [
     {
       "slug": "ac-circuits",
@@ -13,6 +13,12 @@
       "name": "微积分 2",
       "nodes": 17,
       "assets": 43
+    },
+    {
+      "slug": "logic-circuit-design",
+      "name": "論理回路設計",
+      "nodes": 17,
+      "assets": 7
     }
   ],
   "react": {
@@ -334,6 +340,41 @@
       "bytes": 14529
     },
     {
+      "path": "assets/logic-circuit-design/assets/img/pool/主蕴含项-卡诺图-画圈化简-mit6004-01.png",
+      "role": "asset",
+      "bytes": 122385
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool/卡诺图-四变量-格雷码排列-mit6004-01.png",
+      "role": "asset",
+      "bytes": 136450
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool/同步时序电路-单时钟-系统架构-mit6004-01.png",
+      "role": "asset",
+      "bytes": 189764
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool/状态迁移图-有限状态机-等价状态-mit6004-01.png",
+      "role": "asset",
+      "bytes": 158183
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool/真值表-标准形-积之和导出-mit6004-01.png",
+      "role": "asset",
+      "bytes": 154938
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool/触发器-主从D触发器-双锁存器结构-mit6004-01.png",
+      "role": "asset",
+      "bytes": 134987
+    },
+    {
+      "path": "assets/logic-circuit-design/assets/img/pool.md",
+      "role": "asset",
+      "bytes": 3078
+    },
+    {
       "path": "vendor/scheduler.production.js",
       "role": "vendor",
       "bytes": 10264
@@ -486,7 +527,7 @@
     {
       "path": "data.js",
       "role": "data",
-      "bytes": 1312641
+      "bytes": 1920791
     },
     {
       "path": "host.js",
@@ -501,7 +542,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "bytes": 1686
+      "bytes": 1707
     }
   ]
 }
