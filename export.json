@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated_at": "2026-12-03T03:32:07.810Z",
+  "generated_at": "2026-12-06T07:07:58.936Z",
   "subjects": [
     {
       "slug": "ac-circuits",
@@ -13,6 +13,12 @@
       "name": "微积分 2",
       "nodes": 17,
       "assets": 43
+    },
+    {
+      "slug": "fe-exam",
+      "name": "基本情報技術者試験",
+      "nodes": 124,
+      "assets": 1
     },
     {
       "slug": "logic-circuit-design",
@@ -340,6 +346,11 @@
       "bytes": 14529
     },
     {
+      "path": "assets/fe-exam/assets/img/pool.md",
+      "role": "asset",
+      "bytes": 1684
+    },
+    {
       "path": "assets/logic-circuit-design/assets/img/pool/主蕴含项-卡诺图-画圈化简-mit6004-01.png",
       "role": "asset",
       "bytes": 122385
@@ -527,7 +538,7 @@
     {
       "path": "data.js",
       "role": "data",
-      "bytes": 1920791
+      "bytes": 5727961
     },
     {
       "path": "host.js",
@@ -542,7 +553,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "bytes": 1707
+      "bytes": 1737
     }
   ]
 }
